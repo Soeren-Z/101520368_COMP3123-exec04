@@ -1,0 +1,20 @@
+{
+  "name": "101520368_comp3123-exec04",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node app"
+  },
+  "description": "101520368_COMP3123-exec04",
+  "author": {
+    "name": ""
+  },
+  "dependencies": {
+    "express": "^4.14.0",
+    "nodemon": "^3.1.10"
+  },
+  "devDependencies": {
+    "eslint": "^8.21.0"
+  },
+  "eslintConfig": {}
+}
